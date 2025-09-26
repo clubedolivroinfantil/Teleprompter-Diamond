@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teleprompter Diamond</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Teleprompter Diamond</h1>
+    <textarea id="script" placeholder="Cole seu texto aqui..."></textarea>
+    <div class="controls">
+      <button onclick="startScroll()">▶️ Play</button>
+      <button onclick="stopScroll()">⏸️ Pause</button>
+      <button onclick="toggleMirror()">🪞 Espelho</button>
+      <button onclick="toggleTheme()">🌗 Tema</button>
+      <button onclick="speakText()">🔈 TTS</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
